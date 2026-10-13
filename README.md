@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Ayinde+Oluwatosin;Software+Developer;Frontend+%26+Cross-Platform+Builder" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Ayinde+Oluwatosin;Software+Engineer;React+Native+%C2%B7+React+%C2%B7+TypeScript" alt="Typing SVG" />
 </div>
 
 <br />
@@ -16,7 +16,7 @@
 
 ### 👋 About Me
 
-Software Developer at **YipOnline** · based in **Lagos, Nigeria**.
+Software Engineer at **YIP Online** · based in **Lagos, Nigeria**.
 
 I build modern, user-friendly **web and mobile** applications with a strong focus on clean UX, responsive interfaces, and scalable frontend architecture. My day-to-day stack is the **JavaScript / TypeScript** ecosystem — especially **React**, **Next.js**, and **React Native**.
 
@@ -34,6 +34,8 @@ I also work across the full delivery loop: API integration, auth flows, state ma
 </details>
 
 ### 🔗 Connect
+
+Portfolio: [oluwatosin.vercel.app](https://oluwatosin.vercel.app) · [LinkedIn](https://www.linkedin.com/in/oluwatosin-ayinde-41b434367)
 
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/sammie.stringz)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/official_samstringz)
@@ -92,8 +94,11 @@ I also work across the full delivery loop: API integration, auth flows, state ma
 | Project | What I built | Stack | Access |
 | :--- | :--- | :--- | :---: |
 | **AlutaMarket** | Marketplace product experience — UI flows, API integration, and supporting backend services for listings, orders, and user journeys | React · Next.js · Node.js · Express · TypeScript | `Private` |
-| **Rejoyly Mobile** | Cross-platform mobile app built with React Native — screens, navigation, auth, and API-driven features for the Rejoyly product | React Native · Expo · TypeScript · REST APIs | `Private` |
-| **eMigr8Companion** | Companion app experience for migration workflows — guided flows, responsive UI, and integration with backend services | React · TypeScript · Mobile / Web | `Private` |
+| **Rejoyly** | Peer-to-peer marketplace for children's items, live on both stores — real-time chat, offers, and location-aware discovery (YIP Online) | React Native · Expo · TypeScript · REST APIs | [App Store](https://apps.apple.com/ca/app/rejoyly/id6753876875) · [Google Play](https://play.google.com/store/apps/details?id=com.anonymous.rejoylymobile) |
+| **eMigr8 Visa Companion** | Visa guidance app live on the App Store and Google Play — visa routes, coaching, partner marketplace, and in-app subscription billing — plus the admin dashboard and partner/affiliate web portals (Bincom) | React Native · Expo · TypeScript · Firebase | [App Store](https://apps.apple.com/us/app/emigr8-visa-companion/id6791632754) · [Google Play](https://play.google.com/store/apps/details?id=com.eMigr8.companion) |
+| **SabiGuy** | Two-sided services marketplace — bookings, Paystack payments, wallet, KYC, and real-time chat (in development) | React Native · Expo · Socket.io · Paystack | `Private` |
+| **Auvra** | Cultural-heritage preservation app — vaults, collaboration, and AI-assisted transcription (in development) | React Native · Expo · TypeScript · Redux | `Private` |
+| **ThryftUp** | White-label multi-brand store with configurable branding and unified checkout (YIP Online) | React Native · Redux Toolkit · Firebase | `Private` |
 
 <details>
 <summary><b>Want a walkthrough?</b></summary>
@@ -113,11 +118,6 @@ Happy to share architecture notes, screenshots, or a private demo on request.
 ---
 
 ### 📊 GitHub Analytics
-
-<div align="center">
-  <img height="180" src="https://YOUR-APP.vercel.app/api?username=samstringzz&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub stats" />
-  <img height="180" src="https://YOUR-APP.vercel.app/api/top-langs/?username=samstringzz&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</div>
 
 <br />
 
